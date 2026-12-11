@@ -108,6 +108,7 @@ PDF Upload → pdfplumber (text extraction)
 
 ## Project Structure
 
+
 ```
 AI-Handbook-Generator/
 ├── main.py                     # Entry point
